@@ -1,0 +1,27 @@
+AERA WEBSITE — HOSTINGER UPLOAD
+
+Package: index.html plus assets/ (real photos, both videos, original logo).
+All CSS and JavaScript are included inside index.html. No build, database,
+Node.js, WordPress plugin or ChatGPT service is required.
+
+1. Use a Hostinger PHP/HTML website with File Manager access.
+2. Back up any existing website before replacing its files.
+3. Open the correct website's File Manager and public_html folder.
+4. Upload AERA_Hostinger_Website.zip and extract directly into public_html.
+5. Ensure public_html/index.html and public_html/assets/ exist at that level,
+   not inside an extra AERA_Hostinger_Website folder.
+6. If the default Hostinger page remains, remove its default.php placeholder
+   after backing it up. Do not delete unrelated website files.
+7. Visit your domain and refresh. Check photos, videos and the enquiry button.
+
+The enquiry buttons open WhatsApp for +91 78079 79391 with the entered details.
+Visitors still review and send the message; the website does not send it itself.
+The hotel confirms availability and bookings directly. No payments are collected.
+The Google Fonts stylesheet uses an internet connection, with local fallback fonts.
+
+To edit text, styling, animation or WhatsApp details, edit index.html.
+Keep all asset filenames unchanged. The logo background is removed by an inline
+SVG rendering filter shared by the header, footer and animated loader.
+
+Hostinger upload reference:
+https://www.hostinger.com/support/1869114-how-to-upload-backups-with-file-manager-in-hostinger/
